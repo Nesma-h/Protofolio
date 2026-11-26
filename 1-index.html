@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nesma Hesham — Software Engineer, Front-End Developer, and AI Enthusiast.">
+  <meta name="theme-color" content="#0f0a15">
+  <title>Nesma Hesham | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <!-- ==================== HEADER / NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Nesma Hesham home">
+        
+        <span class="brand-bow-wrapper">
+          <img src="assets/bow.png" alt="bow" class="brand-bow-img">
+        </span>
+        <span class="brand-name">Nesma</span>
+        
+        <span class="brand-dot">.</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="assets/cv/Nesma-Hesham-CV.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv">
+          <span data-i18n="nav.cv">CV ↗</span>
+        </a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode"
+          title="Toggle theme">☾</button>
+        <button class="lang-btn" id="languageToggle" type="button" aria-label="Switch language">عربي</button>
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow" data-i18n="hero.eyebrow">SOFTWARE ENGINEER • FRONT-END • AI</span>
+          <h1>
+            <span class="hero-title-prefix">Building digital experiences with </span>
+            <span class="typewriter-text"></span>
+          </h1>
+          <p class="hero-text" data-i18n="hero.text">
+            Computer Science student at Benha University, passionate about software engineering,
+            front-end development, AI, and problem solving.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="hero.projects">View Projects</a>
+
+            <a href="assets/cv/Nesma-Hesham-CV.pdf" download="Nesma-Hesham-CV.pdf" class="btn btn-secondary">
+              <span data-i18n="hero.downloadCv">Download CV ↓</span>
+            </a>
+            <a class="btn btn-secondary" href="#contact" data-i18n="hero.contact">Let's Connect</a>
+          </div>
+
+          <div class="hero-meta">
+            <span><strong>3.83</strong><small data-i18n="hero.gpa">/ 4.00 GPA</small></span>
+            <span class="meta-divider"></span>
+            <span><strong>2027</strong><small data-i18n="hero.graduation">Expected Graduation</small></span>
+            <span class="meta-divider"></span>
+            <span><strong data-i18n="hero.open">Open</strong><small data-i18n="hero.opportunities">to
+                opportunities</small></span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="photo-frame">
+            <div class="photo-glow"></div>
+            <img src="assets/profile.jpeg" alt="Nesma Hesham" class="profile-photo">
+          </div>
+          <div class="floating-card card-top">
+            <span class="floating-icon">⚡</span>
+            <div><strong>React</strong><small>Front-End</small></div>
+          </div>
+          <div class="floating-card card-bottom">
+            <span class="floating-icon">✦</span>
+            <div><strong>AI</strong><small>Python Tools</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow" data-i18n="about.eyebrow">ABOUT ME</span>
+          <h2 data-i18n="about.title">A developer who enjoys turning ideas into real products.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p data-i18n="about.p1">
+              I'm Nesma Hesham, a Computer Science student at Benha University (AI Track) with a strong
+              interest in software engineering, front-end development, artificial intelligence, and problem solving.
+            </p>
+            <p data-i18n="about.p2">
+              I enjoy building practical applications, learning new technologies, and sharing what I learn
+              through mentoring and technical communities.
+            </p>
+            <div class="about-highlights">
+              <div><span>01</span><strong data-i18n="about.h1">Build</strong><small data-i18n="about.h1s">Web & AI
+                  projects</small></div>
+              <div><span>02</span><strong data-i18n="about.h2">Learn</strong><small data-i18n="about.h2s">New tools &
+                  technologies</small></div>
+              <div><span>03</span><strong data-i18n="about.h3">Share</strong><small data-i18n="about.h3s">Mentoring &
+                  community</small></div>
+            </div>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="about-card-header">
+              <span class="status-dot"></span>
+              <span data-i18n="about.available">Currently learning & building</span>
+            </div>
+            <ul class="check-list">
+              <li>React & modern Front-End</li>
+              <li>AI Tools & Frameworks</li>
+              <li>Problem Solving & Data Structures</li>
+              <li>Software Engineering</li>
+              <li>Technical Mentoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <span class="eyebrow" data-i18n="skills.eyebrow">TECH STACK</span>
+          <h2 data-i18n="skills.title">Tools I use to bring ideas to life.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="skill-number">01</span>
+            <h3 data-i18n="skills.frontend">Front-End Development</h3>
+            <p>React, Vite, HTML5, CSS3, Tailwind CSS, Material UI, JavaScript</p>
+            <div class="tag-list"><span>React</span><span>Vite</span><span>Tailwind</span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-number">02</span>
+            <h3 data-i18n="skills.ai">AI Tools & Frameworks</h3>
+            <p>Python, TensorFlow, PyTorch, Scikit-Learn, Keras, Pandas, NumPy, OpenCV, Streamlit</p>
+            <div class="tag-list"><span>TensorFlow</span><span>PyTorch</span><span>Scikit-Learn</span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-number">03</span>
+            <h3 data-i18n="skills.cs">Computer Science</h3>
+            <p>Data Structures, OOP, Problem Solving, Software Architecture, MVC</p>
+            <div class="tag-list"><span>C++</span><span>Python</span><span>Java</span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-number">04</span>
+            <h3 data-i18n="skills.tools">Tools & Platforms</h3>
+            <p>Git, GitHub, Firebase, Firestore, Streamlit, SQL and modern development workflows</p>
+            <div class="tag-list"><span>Git</span><span>Firebase</span><span>Streamlit</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+
+        <div class="section-heading projects-heading reveal">
+          <div>
+            <span class="eyebrow" data-i18n="projects.eyebrow">SELECTED WORK</span>
+            <h2 data-i18n="projects.title">Featured Engineering Projects</h2>
+          </div>
+          <p data-i18n="projects.subtitle">
+            A showcase of AI tools, web applications, and software solutions.
+          </p>
+        </div>
+
+        <!-- ==================== WEB DEVELOPMENT PROJECTS ==================== -->
+        <div class="projects-category reveal">
+          <h3 class="category-title">
+            <span class="category-icon">⚡</span>
+            <span data-i18n="projects.cat_web">Web Development & Frontend Engineering</span>
+          </h3>
+          <div class="projects-grid">
+
+            <!-- Web Project 1: React E-Commerce Platform -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/ecommerce.png" alt="React E-Commerce Platform" class="project-img">
+                <span class="media-label">REACT & FIREBASE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>01</span><span>React</span></div>
+                <h3 data-i18n="project.p4.title">Full-Stack React E-Commerce Platform</h3>
+                <p data-i18n="project.p4.desc">Developed a scalable e-commerce application integrating Firebase
+                  authentication, real-time database state management, dynamic shopping cart, and Tailwind CSS UI
+                  components.</p>
+                <div class="project-tags"><span>React</span><span>Firebase</span><span>Tailwind CSS</span><span>State
+                    Management</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/E-Commerce-React-Project" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 2: Food Court -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/food-court.png" alt="Food Court Ordering System" class="project-img">
+                <span class="media-label">INTERACTIVE WEB</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>02</span><span>JavaScript & jQuery</span></div>
+                <h3 data-i18n="project.p3.title">Food Court Interactive Ordering Engine</h3>
+                <p data-i18n="project.p3.desc">Constructed an interactive food ordering web app with dynamic cart state
+                  calculation, responsive product filtering, and asynchronous UI updates using jQuery.</p>
+                <div class="project-tags"><span>JavaScript</span><span>jQuery</span><span>HTML5</span><span>CSS3</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Food-court" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/Food-court/" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 3: GirlyHotel CSS Project -->
+            <!-- Web Project 3: GirlyHotel CSS Project -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/girly-hotel.png" alt="GirlyHotel Page" class="project-img">
+                <span class="media-label">CSS / HOTEL PAGE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>03</span><span>HTML & CSS</span></div>
+                <h3 data-i18n="project.girlyhotel.title">GirlyHotel Luxury Page</h3>
+                <p data-i18n="project.girlyhotel.desc">A stylish, fully responsive hotel landing web page designed with
+                  elegant typography, custom CSS layouts, and interactive UI components.</p>
+                <div class="project-tags"><span>HTML5</span><span>CSS3 Architecture</span><span>Responsive Web</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/GirlyHotel-CSSProject" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+
+                  <a href="https://nesma-h.github.io/GirlyHotel-CSSProject/" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 4: MissFolio IEEE -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/missfolio.png" alt="MissFolio Professional ATS CV Generator"
+                  class="project-img">
+                <span class="media-label">IEEE BUB PROJECT</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>04</span><span>HTML & CSS</span></div>
+                <h3 data-i18n="project.missfolio.title">MissFolio — ATS-Friendly CV Builder Platform</h3>
+                <p data-i18n="project.missfolio.desc">Responsive web-based portfolio and CV builder designed to help
+                  users create a professional online presence and showcase their skills, projects, and experience with
+                  ATS optimization.</p>
+                <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>UI/UX</span><span>ATS
+                    Optimization</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/MissFolio---IEEE-project" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/MissFolio---IEEE-project/" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 5: Gaming Website CSS -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/css-project.png" alt="CSS Gaming Website Project" class="project-img">
+                <span class="media-label">FRONT-END UI</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>05</span><span>CSS3 Architecture</span></div>
+                <h3 data-i18n="project.cssproj.title">Gaming Website - Advanced CSS Animations</h3>
+                <p data-i18n="project.cssproj.desc">A modern and responsive gaming-themed website designed to showcase
+                  games, tournaments, players, products, and live content through an engaging visual interface.</p>
+                <div class="project-tags"><span>CSS Animations</span><span>Custom Variables</span><span>Flexbox &
+                    Grid</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/css-project" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/css-project/" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 6: Document Insurance -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/document-insurance.png" alt="Document Insurance Web Platform"
+                  class="project-img">
+                <span class="media-label">WEB SYSTEM</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>06</span><span>JavaScript</span></div>
+                <h3 data-i18n="project.insurance.title">Insurance Management Portal</h3>
+                <p data-i18n="project.insurance.desc">Architected a responsive Web Application interface for document
+                  verification and insurance management featuring dynamic DOM manipulation and modular styling.</p>
+                <div class="project-tags"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>DOM
+                    Manipulation</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Ass-Day-6-7-DEPI" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/Ass-Day-6-7-DEPI/" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 7: DEPI Day 12 Assignment -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/depi-day12.png" alt="DEPI Assignment Day 12" class="project-img">
+                <span class="media-label">DEPI FRONT-END</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>07</span><span>HTML & CSS</span></div>
+                <h3 data-i18n="project.depi12.title">DEPI Track — Advanced UI Component Design</h3>
+                <p data-i18n="project.depi12.desc">Implemented responsive interface components utilizing modern CSS
+                  Grid/Flexbox architectures and fluid design standards during the DEPI Front-End track.</p>
+                <div class="project-tags"><span>HTML5</span><span>CSS Grid</span><span>Flexbox</span><span>Responsive
+                    Web</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Day12-DEPI_Assignment" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/Day12-DEPI_Assignment/" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+
+            <!-- AstroVita (Astro-Guard): Astronaut Health Dashboard -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-user-astronaut" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">NASA SPACE APPS TEAM PROJECT</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>08</span><span>TypeScript</span></div>
+                <h3 data-i18n="project.astro.title">AstroVita (Astro-Guard): Astronaut Health Dashboard</h3>
+                <p data-i18n="project.astro.desc">NASA Space Apps Challenge team project: an astronaut-health visualization with an interactive 3D anatomy dashboard built with Three.js. It uses clearly labeled demo data, not live NASA telemetry. Built with Malak Ahmed, HemMat Hamdy, Mohamed El-Safty and Mohanad Mostafa.</p>
+                <div class="project-tags"><span>React</span><span>TypeScript</span><span>Three.js</span><span>Tailwind CSS</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/AstroVita" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- The Metaverse in 2026: Web Presentation -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-vr-cardboard" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">WEB PRESENTATION</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>09</span><span>HTML</span></div>
+                <h3 data-i18n="project.metaverse.title">The Metaverse in 2026: Web Presentation</h3>
+                <p data-i18n="project.metaverse.desc">An interactive presentation about the Metaverse, built as a web page for the Faculty of Computers & AI.</p>
+                <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Metaverse-Presentation-Using-web-" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/Metaverse-Presentation-Using-web-/" target="_blank" rel="noopener noreferrer" data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Sema Cafe Website -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-mug-hot" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">HTML, CSS, JS & JQUERY</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>10</span><span>JavaScript & jQuery</span></div>
+                <h3 data-i18n="project.cafe.title">Sema Cafe Website</h3>
+                <p data-i18n="project.cafe.desc">A multi-page cafe website with login and sign-up pages, built with HTML, CSS, JavaScript and jQuery.</p>
+                <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>jQuery</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Cafe-project" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nesma-h.github.io/Cafe-project/" target="_blank" rel="noopener noreferrer" data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- E-Commerce Admin Dashboard (PHP Backend) -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-gauge-high" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">PHP BACKEND</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>11</span><span>PHP</span></div>
+                <h3 data-i18n="project.emartadmin.title">E-Commerce Admin Dashboard (PHP Backend)</h3>
+                <p data-i18n="project.emartadmin.desc">An e-commerce admin dashboard with a PHP backend that handles user login and sessions, built on the Purple Admin template and documented in a features file.</p>
+                <div class="project-tags"><span>PHP</span><span>Admin Dashboard</span><span>Authentication</span><span>Sessions</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/backend--dashboard-E-commerce" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==================== AI & ML PROJECTS ==================== -->
+        <div class="projects-category reveal" style="margin-top: 60px;">
+          <h3 class="category-title">
+            <span class="category-icon">✦</span>
+            <span data-i18n="projects.cat_ai">AI & Data Science Applications</span>
+          </h3>
+
+          <div class="projects-grid">
+
+            <!-- AI Project 1: Student Performance Prediction -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/student-performance.png" alt="Student Performance Prediction"
+                  class="project-img">
+                <span class="media-label">PYTHON & SCIKIT-LEARN</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>01</span><span>Python</span></div>
+                <h3 data-i18n="project.p1.title">Student Performance Predictive Analytics</h3>
+                <p data-i18n="project.p1.desc">A data analytics and predictive system designed to evaluate student
+                  academic performance and provide grade estimates using Python and Scikit-Learn.</p>
+                <div class="project-tags">
+                  <span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>Streamlit</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Student-Performance-Prediction" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://machine-learning---project-6pqvtojrvisumxepx8chay.streamlit.app/" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI Project 2: NLP Project -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/nlp-project.png" alt="NLP Processing Pipeline" class="project-img">
+                <span class="media-label">PYTHON & NLP</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>02</span><span>Python</span></div>
+                <h3 data-i18n="project.nlp.title">Text Summarization Platform</h3>
+                <p data-i18n="project.nlp.desc">An intelligent text summarization system built with Python NLP libraries
+                  and packaged with a full-featured Streamlit web app interface.</p>
+                <div class="project-tags"><span>Python</span><span>NLTK</span><span>PyTorch</span><span>Streamlit</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/NLP-Project" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI Project 3: Garbage Classification NN -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/garbage-nn.png" alt="Garbage Classification Platform" class="project-img">
+                <span class="media-label">TENSORFLOW & STREAMLIT</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>03</span><span>Python & Streamlit</span></div>
+                <h3 data-i18n="project.garbage.title">Garbage Classification Platform</h3>
+                <p data-i18n="project.garbage.desc">An intelligent vision application built with TensorFlow and OpenCV
+                  that classifies waste items, integrated into an interactive Streamlit web dashboard.</p>
+                <div class="project-tags">
+                  <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Streamlit</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Garbage-Classification--NN-Project" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                  <a href="https://nn-project-wezk8czhyz9xhohvpyyfhf.streamlit.app/" target="_blank"
+                    rel="noopener noreferrer" data-i18n="common.live">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- AI Project 4: Dots and Boxes AI Game -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/projects/dots-and-boxes.png" alt="Dots and Boxes Game Engine" class="project-img">
+                <span class="media-label">C++ & GAME ENGINE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>04</span><span>C++</span></div>
+                <h3 data-i18n="project.p2.title">Smart Game Engine: Dots & Boxes</h3>
+                <p data-i18n="project.p2.desc">Implemented an autonomous game engine in C++ for optimal decision-making,
+                  game state calculation, and move prediction.</p>
+                <div class="project-tags"><span>C++</span><span>Game Development</span><span>Data
+                    Structures</span><span>Logic Systems</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Dots-and-Boxs-Ai-Game-" target="_blank" rel="noopener noreferrer"
+                    data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+
+            <!-- Inclusive Reading Assistant -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-book-open-reader" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">HCI COURSE PROJECT</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>05</span><span>Python</span></div>
+                <h3 data-i18n="project.hcai.title">Inclusive Reading Assistant</h3>
+                <p data-i18n="project.hcai.desc">An AI reading assistant that helps university students understand complex English academic texts with three user-controlled features: Simplify, Summarize and Explain. Built with a FastAPI backend connected to Google Gemini, as a team project for an HCI course.</p>
+                <div class="project-tags"><span>Python</span><span>FastAPI</span><span>Gemini</span><span>Human-Centered AI</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/HCAI-Project" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Intel Image Classification (CNN & MobileNetV2) -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-image" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">DEEP LEARNING</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>06</span><span>Python</span></div>
+                <h3 data-i18n="project.intel.title">Intel Image Classification (CNN & MobileNetV2)</h3>
+                <p data-i18n="project.intel.desc">Image classification on the Intel Image Classification dataset (six scene categories), comparing a custom CNN with MobileNetV2 transfer learning and using Grad-CAM to visualize what influences predictions.</p>
+                <div class="project-tags"><span>Python</span><span>CNN</span><span>MobileNetV2</span><span>Grad-CAM</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Deep-Learning" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Computer Vision: Face Mask Detection & Image Processing -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-camera" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">COMPUTER VISION</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>07</span><span>Python</span></div>
+                <h3 data-i18n="project.cv.title">Computer Vision: Face Mask Detection & Image Processing</h3>
+                <p data-i18n="project.cv.desc">Computer vision work with a face mask object detection notebook, a trained model and a camera script, plus image processing experiments with input and output examples.</p>
+                <div class="project-tags"><span>Python</span><span>Object Detection</span><span>OpenCV</span><span>Image Processing</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Computer-Vision" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Planning & Optimization Algorithms -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-diagram-project" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">OPTIMIZATION ALGORITHMS</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>08</span><span>Python</span></div>
+                <h3 data-i18n="project.opt.title">Planning & Optimization Algorithms</h3>
+                <p data-i18n="project.opt.desc">Notebooks implementing Ant Colony Optimization, Artificial Bee Colony, Elephant Herding Optimization (EHO) and a Genetic Algorithm, with an EHO presentation and convergence plot.</p>
+                <div class="project-tags"><span>Python</span><span>Genetic Algorithm</span><span>Ant Colony</span><span>Bee Colony</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Planning-Optimization-Algorithms" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Python Overview Notebooks -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-brands fa-python" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">PYTHON & DATA</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>09</span><span>Python</span></div>
+                <h3 data-i18n="project.pyover.title">Python Overview Notebooks</h3>
+                <p data-i18n="project.pyover.desc">A set of Jupyter notebooks covering Python fundamentals, data structures, OOP, exception handling, APIs, NumPy and Pandas.</p>
+                <div class="project-tags"><span>Python</span><span>NumPy</span><span>Pandas</span><span>OOP</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Python-Overview" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==================== GAMES, EMBEDDED & DESKTOP ==================== -->
+        <div class="projects-category reveal" style="margin-top: 60px;">
+          <h3 class="category-title">
+            <span class="category-icon">✦</span>
+            <span data-i18n="projects.cat_more">Games, Robotics & Desktop Systems</span>
+          </h3>
+
+          <div class="projects-grid">
+
+            <!-- Frog Frenzy: 3D OpenGL Game -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-gamepad" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">OPENGL GAME</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>01</span><span>C++</span></div>
+                <h3 data-i18n="project.frog.title">Frog Frenzy: 3D OpenGL Game</h3>
+                <p data-i18n="project.frog.desc">A 3D game in C++ and OpenGL with animation, keyboard and mouse controls, three camera modes, dynamic lighting, procedural textures and collision detection.</p>
+                <div class="project-tags"><span>C++</span><span>OpenGL</span><span>3D Graphics</span><span>Collision</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Frog-Frenzy--OpenGL" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- AR Relic Hunter: The Secret Relic Room -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-vr-cardboard" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">AUGMENTED REALITY</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>02</span><span>C#</span></div>
+                <h3 data-i18n="project.relic.title">AR Relic Hunter: The Secret Relic Room</h3>
+                <p data-i18n="project.relic.desc">An educational Augmented Reality game for Android where players explore and collect ancient Egyptian artifacts in their real surroundings. Built with Unity and the Vuforia Engine.</p>
+                <div class="project-tags"><span>Unity</span><span>C#</span><span>Vuforia</span><span>Android</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/RelicHunter-AR-project" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Line Follower & Obstacle Avoidance Robot -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-robot" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">ARDUINO ROBOTICS</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>03</span><span>C++</span></div>
+                <h3 data-i18n="project.linebot.title">Line Follower & Obstacle Avoidance Robot</h3>
+                <p data-i18n="project.linebot.desc">An autonomous Arduino robot that follows a black line and avoids obstacles, scanning left and right to pick the clearest path. Uses manual PWM servo control without external servo libraries.</p>
+                <div class="project-tags"><span>Arduino</span><span>C++</span><span>Sensors</span><span>Robotics</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/Line-Follower-Obstacle-avoidance" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Supermarket Management System -->
+            <article class="project-card">
+              <div class="project-media" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f3e3d6,#e9c9b4);">
+                <i class="fa-solid fa-cart-shopping" style="font-size:5rem;color:var(--primary);opacity:.85" aria-hidden="true"></i>
+                <span class="media-label">PYTHON DESKTOP APP</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>04</span><span>Python</span></div>
+                <h3 data-i18n="project.market.title">Supermarket Management System</h3>
+                <p data-i18n="project.market.desc">A desktop supermarket app in Python with a Tkinter interface and SQLite database: login and sign-up, product management, a shopping cart with live totals and invoice generation.</p>
+                <div class="project-tags"><span>Python</span><span>Tkinter</span><span>SQLite</span><span>GUI</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/Nesma-h/SuperMarket-Management-System---Paython-Tkinter-SQLite" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub Repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & ACTIVITIES ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+
+        <div class="section-heading centered reveal">
+          <span class="eyebrow" data-i18n="experience.eyebrow">EXPERIENCE & ACTIVITIES</span>
+          <h2 data-i18n="experience.title">More than just coding.</h2>
+          <p data-i18n="experience.subtitle">
+            Experiences, communities, mentoring and competitions that shaped my journey.
+          </p>
+        </div>
+
+        <!-- STEMATE -->
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">
+            Jun 2026 — <span data-i18n="experience.present">Present</span>
+          </div>
+
+          <div class="timeline-card experience-card">
+            <div class="experience-image">
+              <img src="assets/experience/stemate.jpg" alt="Nesma Hesham - Stemate Coding Instructor">
+            </div>
+            <div class="experience-content">
+              <span class="timeline-type" data-i18n="experience.role">CODING INSTRUCTOR</span>
+              <h3>Stemate</h3>
+              <p data-i18n="experience.desc">
+                Teaching Scratch, Python, HTML, CSS, JavaScript, MIT App Inventor,
+                PictoBlox, LEGO Spike Essential/Prime, and introductory AI concepts.
+              </p>
+              <div class="experience-tags">
+                <span>Teaching</span>
+                <span>Coding</span>
+                <span>Robotics</span>
+                <span>Mentoring</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- GDG -->
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026</div>
+
+          <div class="timeline-card experience-card">
+            <div class="experience-image">
+              <img src="assets/experience/gdg-mentor.jpg" alt="Nesma Hesham - Front-End Mentor at GDG">
+            </div>
+            <div class="experience-content">
+              <span class="timeline-type">FRONT-END MENTOR</span>
+              <h3>GDG on Campus</h3>
+              <p data-i18n="experience.gdg">
+                Participating as a Front-End Mentor, helping learners understand
+                web development concepts and sharing practical knowledge.
+              </p>
+              <div class="experience-tags">
+                <span>Front-End</span>
+                <span>Mentoring</span>
+                <span>Community</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ICPC COACH -->
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026</div>
+
+          <div class="timeline-card experience-card">
+            <div class="experience-image">
+              <img src="assets/experience/icpc-coach.jpg" alt="Nesma Hesham - ICPC Benha Community Coach">
+            </div>
+            <div class="experience-content">
+              <span class="timeline-type">ICPC COACH</span>
+              <h3>ICPC Benha Community</h3>
+              <p data-i18n="experience.icpcCoach">
+                Participating as a coach in ICPC Benha Community and supporting
+                students in problem solving and competitive programming.
+              </p>
+              <div class="experience-tags">
+                <span>Problem Solving</span>
+                <span>C++</span>
+                <span>Competitive Programming</span>
+                <span>Coaching</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ICPC COMPETITIONS -->
+        <div class="competition-section reveal">
+          <div class="competition-heading">
+            <span class="eyebrow">ICPC</span>
+            <h3 data-i18n="experience.icpcTitle">ICPC Competition Journey</h3>
+            <p data-i18n="experience.icpcText">
+              Participated in ICPC competitions three times, gaining valuable
+              experience in teamwork, problem solving and competitive programming.
+            </p>
+          </div>
+
+          <div class="competition-gallery">
+            <article class="competition-card">
+              <div class="competition-image">
+                <img src="assets/experience/icpc-1.jpg" alt="ICPC Benha Competition - Participation 1">
+                <span>01</span>
+              </div>
+              <div class="competition-info">
+                <h4>ICPC Competition</h4>
+                <p data-i18n="experience.icpc1">First participation</p>
+              </div>
+            </article>
+
+            <article class="competition-card">
+              <div class="competition-image">
+                <img src="assets/experience/icpc-2.jpg" alt="ICPC Benha Competition - Participation 2">
+                <span>02</span>
+              </div>
+              <div class="competition-info">
+                <h4>ICPC Competition</h4>
+                <p data-i18n="experience.icpc2">Second participation</p>
+              </div>
+            </article>
+
+            <article class="competition-card">
+              <div class="competition-image">
+                <img src="assets/experience/icpc-3.jpg" alt="ICPC Benha Competition - Participation 3">
+                <span>03</span>
+              </div>
+              <div class="competition-info">
+                <h4>ICPC Competition</h4>
+                <p data-i18n="experience.icpc3">Third participation - as a coach</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- OTHER ACTIVITIES -->
+        <div class="activities reveal">
+          <h3 data-i18n="activities.title">Leadership & Activities</h3>
+          <div class="activity-grid">
+            <span>Frontend Mentor — GDG on Campus</span>
+            <span>ICPC Benha Community — Coach</span>
+            <span>ICPC Competition Participant ×3</span>
+            <span>Frontend Member — IEEE BUB Student Branch</span>
+            <span>PR Member — IEEE BUB Student Branch</span>
+            <span>Project Management — Enactus</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION / TRAINING ==================== -->
+    <section class="section section-alt" id="education">
+      <div class="container two-column">
+        <div class="info-block reveal">
+          <span class="eyebrow" data-i18n="education.eyebrow">EDUCATION</span>
+          <h2 data-i18n="education.title">Benha University</h2>
+          <p data-i18n="education.degree">Faculty of Computers and Artificial Intelligence — AI Track</p>
+          <div class="big-stat">3.83<span>/4.00</span></div>
+          <p class="muted" data-i18n="education.graduation">Expected Graduation: 2027</p>
+        </div>
+
+        <div class="info-block reveal">
+          <span class="eyebrow" data-i18n="training.eyebrow">PROFESSIONAL TRAINING</span>
+          <ul class="training-list">
+            <li><span>01</span>DEPI Front-End React Track <small data-i18n="training.current">(Current)</small></li>
+            <li><span>02</span>Bravo Web Development Training <small>(2 Months)</small></li>
+            <li><span>03</span>ITI Introduction to Web Development</li>
+            <li><span>04</span>GDG Frontend Bootcamp</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow" data-i18n="contact.eyebrow">GET IN TOUCH</span>
+          <h2 data-i18n="contact.title">Have an idea, opportunity, or just want to say hello?</h2>
+          <p data-i18n="contact.text">
+            I'm always interested in learning, collaborating, and building meaningful things.
+          </p>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/nesmaa-heesham" target="_blank" rel="noopener noreferrer">LinkedIn
+              ↗</a>
+            <a href="https://github.com/Nesma-h" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://codeforces.com/profile/N_esma" target="_blank" rel="noopener noreferrer">Codeforces ↗</a>
+            <a href="mailto:nesmaahh1@gmail.com">Email ↗</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/xnpqbqez" method="POST">
+          <div class="form-row">
+            <label>
+              <span data-i18n="form.name">Name</span>
+              <input type="text" name="name" placeholder="Your name" data-i18n-placeholder="form.namePlaceholder"
+                required>
+            </label>
+            <label>
+              <span data-i18n="form.email">Email</span>
+              <input type="email" name="email" placeholder="you@example.com"
+                data-i18n-placeholder="form.emailPlaceholder" required>
+            </label>
+          </div>
+
+          <label>
+            <span data-i18n="form.subject">Subject</span>
+            <input type="text" name="subject" placeholder="How can I help?"
+              data-i18n-placeholder="form.subjectPlaceholder" required>
+          </label>
+
+          <label>
+            <span data-i18n="form.message">Message</span>
+            <textarea name="message" rows="6" placeholder="Write your message..."
+              data-i18n-placeholder="form.messagePlaceholder" required></textarea>
+          </label>
+
+          <button class="btn btn-primary form-submit" type="submit" data-i18n="form.send">
+            Send Message ↗
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nesma Hesham. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <a href="#top" data-i18n="footer.back">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
