@@ -184,6 +184,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
             "project.depi12.title": "DEPI Track — Advanced UI Component Design",
             "project.depi12.desc": "Implemented responsive interface components utilizing modern CSS Grid/Flexbox architectures and fluid design standards during the DEPI Front-End track.",
+            "project.lamma.title": "Lamma — Tech Events Platform for Egypt",
+            "project.lamma.desc": "A platform for tech events in Egypt: find hackathons, workshops and meetups that match your interests, book a seat or join the waiting list, go together with people from your area, and build a hackathon team. React front end, Node and Express server, SQLite database, optional Gemini for the AI features. Built with a team of six as our DEPI graduation project.",
+            "project.churn.title": "Telco Customer Churn Analysis",
+            "project.churn.desc": "An end-to-end look at why telecom customers leave, on the IBM Telco dataset (7,043 customers): data quality and cleaning, outliers, one-hot encoding, an 80/20 split with SMOTE, descriptive and inferential statistics, and PCA and UMAP side by side. Course project for Advanced Data Analytics.",
+            "project.sarcasm.title": "Sarcasm Lens — Arabic Sarcasm Detection",
+            "project.sarcasm.desc": "Arabic sarcasm detection on the ArSarcasm-v2 dataset: a BiLSTM with TF-IDF baseline and a fine-tuned MARBERTv2 model, with a Streamlit app for checking a single tweet. The fine-tuned model is published on Hugging Face.",
 
             "project.p1.title": "Student Performance Predictive Analytics",
             "project.p1.desc": "A data analytics and predictive system designed to evaluate student academic performance and provide grade estimates using Python and Scikit-Learn.",
@@ -336,6 +342,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
             "project.depi12.title": "تصميم مكونات الواجهات المتقدمة — مسار DEPI",
             "project.depi12.desc": "تنفيذ مكونات واجهة مستخدم متجاوبة باستخدام تقنيات CSS Grid وFlexbox المعاصرة ومعايير التصميم المرن ضمن تدريب DEPI.",
+            "project.lamma.title": "لمّة — منصة الفعاليات التقنية في مصر",
+            "project.lamma.desc": "منصة للفعاليات التقنية في مصر: هاكاثونات وورش ولقاءات تناسب اهتماماتك، تحجز مكان أو تنضم لقائمة الانتظار، تروح مع ناس من منطقتك، وتكوّن فريق هاكاثون. واجهة React، وسيرفر Node وExpress، وقاعدة بيانات SQLite، وGemini اختياري للمميزات الذكية. مشروع تخرج DEPI لفريق من ستة أفراد.",
+            "project.churn.title": "تحليل تسرّب عملاء الاتصالات",
+            "project.churn.desc": "تحليل متكامل لأسباب ترك عملاء شركات الاتصالات، على بيانات IBM Telco (٧٠٤٣ عميل): جودة البيانات وتنظيفها، القيم الشاذة، الترميز، تقسيم ٨٠/٢٠ مع SMOTE، إحصاء وصفي واستدلالي، وPCA وUMAP جنب لجنب. مشروع مادة Advanced Data Analytics.",
+            "project.sarcasm.title": "ساركازم لينس — كشف السخرية في العربية",
+            "project.sarcasm.desc": "كشف السخرية في النصوص العربية على بيانات ArSarcasm-v2: نموذج BiLSTM مع TF-IDF كنموذج أساسي، وMARBERTv2 بعد ضبطه، مع تطبيق Streamlit لفحص تغريدة واحدة. النموذج منشور على Hugging Face.",
 
             "project.p1.title": "منظومة التنبؤ بأداء الطلاب والتحليل التنبؤي",
             "project.p1.desc": "تطوير تطبيق تحليلي ونظام تنبؤي لتقييم الأداء الأكاديمي للطلاب باستخدام مكتبات Python وScikit-Learn.",
