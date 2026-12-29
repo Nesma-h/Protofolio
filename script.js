@@ -130,7 +130,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "nav.contact": "Contact",
 
             "hero.title_prefix": "Building digital experiences with ",
-            "hero.eyebrow": "SOFTWARE ENGINEER • FRONT-END • AI",
+            "hero.eyebrow": "SOFTWARE ENGINEER • FRONT-END • UI/UX • AI",
             "hero.text": "Computer Science student at Benha University, passionate about software engineering, front-end development, AI, and problem solving.",
             "hero.projects": "View Projects",
             "hero.contact": "Let's Connect",
@@ -164,44 +164,44 @@ document.addEventListener("DOMContentLoaded", function () {
             "projects.cat_ai": "AI & Data Science Applications",
             "projects.cat_web": "Web Development & Frontend Engineering",
 
-            "project.p4.title": "Full-Stack React E-Commerce Platform",
-            "project.p4.desc": "Developed a scalable e-commerce application integrating Firebase authentication, real-time database state management, dynamic shopping cart, and Tailwind CSS UI components.",
+            "project.p4.title": "React E-Commerce Storefront",
+            "project.p4.desc": "An online store built with React 19 and Vite: sign-up and login with Firebase, user profiles in Firestore, and a cart that talks to a local JSON API. Shop, cart, wishlist and compare pages, with Tailwind CSS and MUI for the interface and lazy-loaded routes.",
 
             "project.p3.title": "Food Court Interactive Ordering Engine",
-            "project.p3.desc": "Constructed an interactive food ordering web app with dynamic cart state calculation, responsive product filtering, and asynchronous UI updates using jQuery.",
+            "project.p3.desc": "A food ordering page built with HTML, CSS and jQuery: a product grid, a cart that keeps its items in localStorage and updates the total as you add products, and a carousel for the offers.",
 
             "project.girlyhotel.title": "GirlyHotel Luxury Page",
-            "project.girlyhotel.desc": "A stylish, fully responsive hotel landing web page designed with elegant typography, custom CSS layouts, and interactive UI components.",
+            "project.girlyhotel.desc": "A hotel landing page built with HTML and CSS: a large hero image, sections laid out by hand, and a layout that adapts on smaller screens.",
 
-            "project.missfolio.title": "MissFolio — ATS-Friendly CV Builder Platform",
-            "project.missfolio.desc": "Responsive web-based portfolio and CV builder designed to help users create a professional online presence and showcase their skills, projects, and experience with ATS optimization.",
+            "project.missfolio.title": "MissFolio — CV Builder Landing Page",
+            "project.missfolio.desc": "A static landing page for a CV and portfolio builder, built as an IEEE BUB student branch team project: a hero, the steps to build a CV, templates, the team and testimonials, in HTML and CSS.",
 
-            "project.cssproj.title": "Gaming Website - Advanced CSS Animations",
-            "project.cssproj.desc": "A modern and responsive gaming-themed website designed to showcase games, tournaments, players, products, and live content through an engaging visual interface.",
+            "project.cssproj.title": "Gaming Website — CSS Layout and Animation",
+            "project.cssproj.desc": "A gaming-themed site built with HTML and CSS: sections for games, tournaments, players, products and live streams, with keyframe animations and CSS variables for the colours.",
 
-            "project.insurance.title": "Insurance Management Portal",
-            "project.insurance.desc": "Architected a responsive Web Application interface for document verification and insurance management featuring dynamic DOM manipulation and modular styling.",
+            "project.insurance.title": "Insurance Company Landing Page",
+            "project.insurance.desc": "A responsive landing page for an insurance company, built from a design during the DEPI track: hero, about, statistics counters, team, news, testimonials and contact sections, in HTML and CSS.",
 
-            "project.depi12.title": "DEPI Track — Advanced UI Component Design",
-            "project.depi12.desc": "Implemented responsive interface components utilizing modern CSS Grid/Flexbox architectures and fluid design standards during the DEPI Front-End track.",
+            "project.depi12.title": "DEPI Day 12 — Portfolio and CV Pages",
+            "project.depi12.desc": "Two pages written in HTML and CSS for the DEPI track: a personal portfolio page and a CV page, both with media queries so they hold up on smaller screens.",
             "project.lamma.title": "Lamma — Tech Events Platform for Egypt",
-            "project.lamma.desc": "A platform for tech events in Egypt: find hackathons, workshops and meetups that match your interests, book a seat or join the waiting list, go together with people from your area, and build a hackathon team. React front end, Node and Express server, SQLite database, optional Gemini for the AI features. Built with a team of six as our DEPI graduation project.",
+            "project.lamma.desc": "A platform for tech events in Egypt: find hackathons, workshops and meetups that match your interests, book a seat or join the waiting list, go with people from your area, and build a hackathon team. The interface was designed in Figma first, then built in React, with a Node and Express server, a SQLite database and optional Gemini for the AI features. Built with a team of six as our DEPI graduation project.",
             "project.churn.title": "Telco Customer Churn Analysis",
             "project.churn.desc": "An end-to-end look at why telecom customers leave, on the IBM Telco dataset (7,043 customers): data quality and cleaning, outliers, one-hot encoding, an 80/20 split with SMOTE, descriptive and inferential statistics, and PCA and UMAP side by side. Course project for Advanced Data Analytics.",
             "project.sarcasm.title": "Sarcasm Lens — Arabic Sarcasm Detection",
             "project.sarcasm.desc": "Arabic sarcasm detection on the ArSarcasm-v2 dataset: a BiLSTM with TF-IDF baseline and a fine-tuned MARBERTv2 model, with a Streamlit app for checking a single tweet. The fine-tuned model is published on Hugging Face.",
 
             "project.p1.title": "Student Performance Predictive Analytics",
-            "project.p1.desc": "A data analytics and predictive system designed to evaluate student academic performance and provide grade estimates using Python and Scikit-Learn.",
+            "project.p1.desc": "A machine learning project that predicts student performance two ways: pass or fail, and the final grade. Several models were compared and an SVM was picked for both, then served through a Streamlit app.",
 
             "project.nlp.title": "Text Summarization Platform",
-            "project.nlp.desc": "An intelligent text summarization system built with Python NLP libraries and packaged with a full-featured Streamlit web app interface.",
+            "project.nlp.desc": "A text summarizer in a Streamlit app: TF-IDF picks the most important sentences with NLTK and scikit-learn, and a BART model writes a shorter version of the text.",
 
             "project.garbage.title": "Garbage Classification Platform",
-            "project.garbage.desc": "An intelligent vision application built with TensorFlow and OpenCV that classifies waste items, integrated into an interactive Streamlit web dashboard.",
+            "project.garbage.desc": "A waste classifier built with TensorFlow: a CNN trained from scratch and MobileNetV2 transfer learning, served in a Streamlit app that sorts a photo into one of seven categories.",
 
-            "project.p2.title": "Smart Game Engine: Dots & Boxes",
-            "project.p2.desc": "Implemented an autonomous game engine in C++ for optimal decision-making, game state calculation, and move prediction.",
+            "project.p2.title": "Dots and Boxes with a Minimax AI",
+            "project.p2.desc": "A Dots and Boxes game in Python with Pygame: human against human, human against AI and AI against AI, with a Minimax player that uses alpha-beta pruning and three difficulty levels.",
 
             "project.astro.title": "AstroVita (Astro-Guard): Astronaut Health Dashboard",
             "project.astro.desc": "NASA Space Apps Challenge team project: an astronaut-health visualization with an interactive 3D anatomy dashboard built with Three.js. It uses clearly labeled demo data, not live NASA telemetry. Built with Malak Ahmed, HemMat Hamdy, Mohamed El-Safty and Mohanad Mostafa.",
@@ -229,13 +229,14 @@ document.addEventListener("DOMContentLoaded", function () {
             "project.linebot.desc": "An autonomous Arduino robot that follows a black line and avoids obstacles, scanning left and right to pick the clearest path. Uses manual PWM servo control without external servo libraries.",
             "project.market.title": "Supermarket Management System",
             "project.market.desc": "A desktop supermarket app in Python with a Tkinter interface and SQLite database: login and sign-up, product management, a shopping cart with live totals and invoice generation.",
+            "project.tasks.title": "GDG, DEPI and IEEE Course Tasks",
+            "project.tasks.desc": "Three repos that collect the small pages I built in GDG, DEPI and IEEE BUB sessions and bootcamps: 11 folders for GDG, 7 for DEPI and 6 for IEEE, merged by programme with their original commit history. Every folder has its own README, and each repo opens with a table of what it holds.",
             "projects.cat_more": "Games, Robotics & Desktop Systems",
             "common.live": "Live Demo ↗",
             "common.github": "GitHub Repo ↗",
 
             "experience.eyebrow": "EXPERIENCE",
             "experience.title": "Learning, building, and helping others grow.",
-            "experience.present": "Present",
             "experience.role": "CODING INSTRUCTOR",
             "experience.desc": "Teaching Scratch, Python, HTML, CSS, JavaScript, MIT App Inventor, PictoBlox, LEGO Spike Essential/Prime, and introductory AI concepts.",
             "experience.subtitle": "Experiences, communities, mentoring and competitions that shaped my journey.",
@@ -245,7 +246,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "experience.icpcText": "Participated in ICPC competitions three times, gaining valuable experience in teamwork, problem solving and competitive programming.",
             "experience.icpc1": "First participation",
             "experience.icpc2": "Second participation",
-            "experience.icpc3": "Third participation",
+            "experience.icpc3": "Third participation — as a coach",
             "activities.title": "Leadership & Activities",
 
             "education.eyebrow": "EDUCATION",
@@ -254,7 +255,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "education.graduation": "Expected Graduation: 2027",
 
             "training.eyebrow": "PROFESSIONAL TRAINING",
-            "training.current": "(Current)",
+            "training.current": "(2026)",
 
             "contact.eyebrow": "GET IN TOUCH",
             "contact.title": "Have an idea, opportunity, or just want to say hello?",
@@ -287,7 +288,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "nav.cv": "السيرة الذاتية ↗",
             "hero.cv": "عرض الـCV ↗",
             "hero.downloadCv": "تحميل الـCV ↓",
-            "hero.eyebrow": "هندسة برمجيات • Front-End • ذكاء اصطناعي",
+            "hero.eyebrow": "هندسة برمجيات • Front-End • UI/UX • ذكاء اصطناعي",
             "hero.text": "طالبة علوم حاسب في جامعة بنها، شغوفة بهندسة البرمجيات وتطوير الواجهات والذكاء الاصطناعي وحل المشكلات.",
             "hero.projects": "شوفي مشاريعي",
             "hero.contact": "تواصلي معي",
@@ -322,44 +323,44 @@ document.addEventListener("DOMContentLoaded", function () {
             "projects.cat_ai": "تطبيقات الذكاء الاصطناعي وعلوم البيانات",
             "projects.cat_web": "تطوير الويب وهندسة الواجهات (Front-End)",
 
-            "project.p4.title": "منصة تجارة إلكترونية متكاملة بـ React",
-            "project.p4.desc": "تطوير تطبيق تجارة إلكترونية متكامل يتضمن مصادقة المستخدمين عبر Firebase، إدارة الحالة الحية (State Management)، سلة تسوق تفاعلية، وتنسيقات Tailwind CSS.",
+            "project.p4.title": "متجر إلكتروني بـ React",
+            "project.p4.desc": "متجر إلكتروني بـ React 19 وVite: تسجيل حساب ودخول بـ Firebase، وبروفايلات المستخدمين في Firestore، وسلة بتتكلم مع JSON API محلي. صفحات للمتجر والسلة والمفضلة والمقارنة، مع Tailwind CSS وMUI للواجهة ومسارات lazy-loaded.",
 
             "project.p3.title": "مُحرك طلب الطعام التفاعلي (Food Court)",
-            "project.p3.desc": "بناء تطبيق ويب تفاعلي لطلب الطعام يتضمن حساب ديناميكي لعناصر السلة، تصفية المنتجات، وتحديث الواجهة بطريقة غير متزامنة باستخدام jQuery.",
+            "project.p3.desc": "صفحة طلب طعام بـ HTML وCSS وjQuery: شبكة منتجات، وسلة بتحفظ عناصرها في localStorage وبتحدّث الإجمالي مع كل إضافة، وسلايدر للعروض.",
 
             "project.girlyhotel.title": "صفحة GirlyHotel الفندقية",
-            "project.girlyhotel.desc": "تصميم واجهة هبوط متجاوبة وأنيقة لموقع فندقي باستخدام تقنيات CSS المتقدمة وتخطيطات متناسقة.",
+            "project.girlyhotel.desc": "صفحة هبوط لفندق بـ HTML وCSS: صورة رئيسية كبيرة وأقسام متنسقة، وتخطيط بيتبدل على الشاشات الصغيرة.",
 
-            "project.missfolio.title": "منصة MissFolio — إنشاء السير الذاتية المتوافقة مع ATS",
-            "project.missfolio.desc": "تصميم وتطوير منصة ويب تفاعلية تتيح للمستخدمين إنشاء سير ذاتية احترافية ومتوافقة مع أنظمة الفرز الآلي (ATS) مع واجهات متجاوبة بالكامل.",
+            "project.missfolio.title": "MissFolio — صفحة هبوط لمنشئ سير ذاتية",
+            "project.missfolio.desc": "صفحة هبوط ثابتة لمنشئ سير ذاتية وبورتفوليو، كمشروع فريق في IEEE BUB: مقدمة، وخطوات إنشاء الـCV، والقوالب، والفريق، وآراء المستخدمين، بـ HTML وCSS.",
 
-            "project.cssproj.title": "موقع الألعاب - أنظمة التنسيق والأنيميشن المتقدم",
-            "project.cssproj.desc": "موقع للألعاب عصري ومتجاوب يعرض الألعاب، البطولات، اللاعبين، والمنتجات عبر واجهة مستخدم جذابة بصرياً.",
+            "project.cssproj.title": "موقع ألعاب — تخطيط وأنيميشن بـ CSS",
+            "project.cssproj.desc": "موقع بثيم الألعاب بـ HTML وCSS: أقسام للألعاب والبطولات واللاعبين والمنتجات والبث، مع أنيميشن بـ keyframes ومتغيرات CSS للألوان.",
 
-            "project.insurance.title": "بوابة إدارة وتأمين المستندات الرقمية",
-            "project.insurance.desc": "بناء واجهة تطبيق ويب متجاوبة للتحقق من المستندات وخدمات التأمين مع إدارة عناصر الصفحة (DOM) وتنسيق نمطي محكم.",
+            "project.insurance.title": "صفحة هبوط لشركة تأمين",
+            "project.insurance.desc": "صفحة هبوط متجاوبة لشركة تأمين، اتبنت من تصميم جاهز في مسار DEPI: هيرو، وعن الشركة، وعدّادات أرقام، والفريق، والأخبار، وآراء العملاء، وقسم تواصل، بـ HTML وCSS.",
 
-            "project.depi12.title": "تصميم مكونات الواجهات المتقدمة — مسار DEPI",
-            "project.depi12.desc": "تنفيذ مكونات واجهة مستخدم متجاوبة باستخدام تقنيات CSS Grid وFlexbox المعاصرة ومعايير التصميم المرن ضمن تدريب DEPI.",
+            "project.depi12.title": "تاسك اليوم 12 في DEPI — بورتفوليو وصفحة CV",
+            "project.depi12.desc": "صفحتين بـ HTML وCSS لتاسك في مسار DEPI: صفحة بورتفوليو شخصية وصفحة CV، والاتنين فيهم media queries عشان يظبطوا على الشاشات الصغيرة.",
             "project.lamma.title": "لمّة — منصة الفعاليات التقنية في مصر",
-            "project.lamma.desc": "منصة للفعاليات التقنية في مصر: هاكاثونات وورش ولقاءات تناسب اهتماماتك، تحجز مكان أو تنضم لقائمة الانتظار، تروح مع ناس من منطقتك، وتكوّن فريق هاكاثون. واجهة React، وسيرفر Node وExpress، وقاعدة بيانات SQLite، وGemini اختياري للمميزات الذكية. مشروع تخرج DEPI لفريق من ستة أفراد.",
+            "project.lamma.desc": "منصة للفعاليات التقنية في مصر: هاكاثونات وورش ولقاءات على مقاس اهتماماتك، تحجز مكان أو تنضم لقائمة الانتظار، تروح مع ناس من منطقتك، وتكوّن فريق هاكاثون. الواجهة اتصممت في Figma الأول وبعدها اتبنت بـ React، مع سيرفر Node وExpress وقاعدة بيانات SQLite وGemini اختياري للمميزات الذكية. مشروع تخرج DEPI لفريق من ستة أفراد.",
             "project.churn.title": "تحليل تسرّب عملاء الاتصالات",
             "project.churn.desc": "تحليل متكامل لأسباب ترك عملاء شركات الاتصالات، على بيانات IBM Telco (٧٠٤٣ عميل): جودة البيانات وتنظيفها، القيم الشاذة، الترميز، تقسيم ٨٠/٢٠ مع SMOTE، إحصاء وصفي واستدلالي، وPCA وUMAP جنب لجنب. مشروع مادة Advanced Data Analytics.",
             "project.sarcasm.title": "ساركازم لينس — كشف السخرية في العربية",
             "project.sarcasm.desc": "كشف السخرية في النصوص العربية على بيانات ArSarcasm-v2: نموذج BiLSTM مع TF-IDF كنموذج أساسي، وMARBERTv2 بعد ضبطه، مع تطبيق Streamlit لفحص تغريدة واحدة. النموذج منشور على Hugging Face.",
 
             "project.p1.title": "منظومة التنبؤ بأداء الطلاب والتحليل التنبؤي",
-            "project.p1.desc": "تطوير تطبيق تحليلي ونظام تنبؤي لتقييم الأداء الأكاديمي للطلاب باستخدام مكتبات Python وScikit-Learn.",
+            "project.p1.desc": "مشروع تعلم آلي بيتنبأ بأداء الطلاب بطريقتين: نجاح أو رسوب، والدرجة النهائية. اتقارنت كذا موديل واتختار SVM للاتنين، وبعدها اتعرض في تطبيق Streamlit.",
 
             "project.nlp.title": "منصة تلخيص النصوص الذكية",
-            "project.nlp.desc": "تطوير نظام معالجة لغات طبيعية لتلخيص النصوص باستخدام مكتبات Python مع واجهة تفاعلية عبر Streamlit.",
+            "project.nlp.desc": "ملخّص نصوص في تطبيق Streamlit: TF-IDF بيختار أهم الجمل بـ NLTK وscikit-learn، وموديل BART بيكتب نسخة أقصر من النص.",
 
             "project.garbage.title": "منصة تصنيف النفايات الذكية",
-            "project.garbage.desc": "تطبيق رؤية حاسوبية ذكي مدمج بأدوات TensorFlow وOpenCV لتصنيف المخلفات مع لوحة تحكم تفاعلية عبر Streamlit.",
+            "project.garbage.desc": "مصنّف مخلفات بـ TensorFlow: CNN متدرب من الأول وMobileNetV2 بـ Transfer Learning، معروض في تطبيق Streamlit بيصنّف الصورة لواحدة من سبع فئات.",
 
-            "project.p2.title": "مُحرك الألعاب الذكي: Dots & Boxes",
-            "project.p2.desc": "برمجة مُحرك ألعاب ذكي بـ C++ لحساب حالات اللعب وتقديم قرارات وحركات مثالية أوتوماتيكيًا.",
+            "project.p2.title": "Dots and Boxes بذكاء Minimax",
+            "project.p2.desc": "لعبة Dots and Boxes بـ Python وPygame: لاعب ضد لاعب، ولاعب ضد الكمبيوتر، وكمبيوتر ضد كمبيوتر، بلاعب Minimax مع alpha-beta pruning وثلاث مستويات صعوبة.",
 
             "project.astro.title": "AstroVita (Astro-Guard): لوحة صحة رواد الفضاء",
             "project.astro.desc": "مشروع فريق في NASA Space Apps Challenge: عرض تفاعلي لصحة رواد الفضاء بنموذج تشريح ثلاثي الأبعاد مبني بـ Three.js. بيستخدم بيانات تجريبية واضحة مش بيانات حية من NASA. اتعمل مع Malak Ahmed وHemMat Hamdy وMohamed El-Safty وMohanad Mostafa.",
@@ -387,13 +388,14 @@ document.addEventListener("DOMContentLoaded", function () {
             "project.linebot.desc": "روبوت Arduino ذاتي بيتبع خط أسود وبيتجنب العوائق، وبيعمل مسح يمين وشمال عشان يختار الطريق الأوضح. بيستخدم تحكم PWM يدوي في السيرفو من غير مكتبات سيرفو خارجية.",
             "project.market.title": "نظام إدارة سوبر ماركت",
             "project.market.desc": "تطبيق سوبر ماركت ديسكتوب بـ Python وواجهة Tkinter وقاعدة بيانات SQLite: تسجيل دخول وإنشاء حساب وإدارة منتجات وسلة مشتريات بإجمالي لحظي وإنشاء فواتير.",
+            "project.tasks.title": "تاسكات GDG وDEPI وIEEE",
+            "project.tasks.desc": "ثلاث ريبوهات بتجمع الصفحات الصغيرة اللي عملتها في سيشنات وبوتكامبات GDG وDEPI وIEEE BUB: 11 فولدر لـ GDG و7 لـ DEPI و6 لـ IEEE، متجمعة حسب البرنامج مع تاريخ الكوميتس الأصلي. كل فولدر فيه README صغير وكل ريبو بيبدأ بجدول بكل اللي جواه.",
             "projects.cat_more": "ألعاب وروبوتات وأنظمة ديسكتوب",
             "common.live": "المشروع Live ↗",
             "common.github": "GitHub Repo ↗",
 
             "experience.eyebrow": "الخبرة",
             "experience.title": "بتعلم وببني مشاريع وبساعد غيري يتعلم.",
-            "experience.present": "حتى الآن",
             "experience.role": "CODING INSTRUCTOR",
             "experience.desc": "بدرّس Scratch وPython وHTML وCSS وJavaScript وMIT App Inventor وPictoBlox وLEGO Spike Essential/Prime، بالإضافة لمفاهيم أدوات الذكاء الاصطناعي للمبتدئين.",
             "experience.subtitle": "تجارب ومجتمعات وMentoring ومسابقات كان ليها دور كبير في رحلتي.",
@@ -412,7 +414,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "education.graduation": "التخرج المتوقع: 2027",
 
             "training.eyebrow": "التدريب المهني",
-            "training.current": "(حاليًا)",
+            "training.current": "(2026)",
 
             "contact.eyebrow": "تواصلي معي",
             "contact.title": "عندك فكرة، فرصة، أو حتى حابة تقولي Hello؟",
